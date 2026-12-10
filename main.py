@@ -3,6 +3,10 @@
 
 Writes one developer horror story, a single sentence of 131 characters,
 to /output/entry.txt. Stdlib only; no network, no input files.
+
+Formula: two nightmares locked together — a Friday-night deploy and a
+green test suite that had been lying for six months. The payoff is total
+and already happened: the safety net itself was the horror.
 """
 
 import os
